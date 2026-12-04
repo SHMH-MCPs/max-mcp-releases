@@ -26,7 +26,7 @@ Start-Process "$env:APPDATA\MCPs\MaxMcp\bin\max-mcp.exe" -ArgumentList "--login 
 - The download is the official setup from GitHub (https://github.com/SHMH-MCPs/max-mcp-releases/releases/latest/download/MaxMcp-Setup.exe); it verifies what it downloads against the release's SHA256SUMS.txt.
 - Run the lines as they are: setup leaves helper programs running, so `Start-Process -Wait` would never return.
 - Exit code 0: installed. Anything else: show the person the output and stop.
-- Setup connects the AI assistants it finds on this PC (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Gemini CLI, Codex) to 3ds Max MCP.
+- Setup connects the AI assistants it finds on this PC (Claude Code, Claude Desktop, Cline, Cursor, VS Code, Windsurf, Gemini CLI, Codex) to 3ds Max MCP.
 - 3ds Max loads the plug-in at its next start: restart 3ds Max if it is open.
 
 ## 2. Sign in
